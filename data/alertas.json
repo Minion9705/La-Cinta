@@ -1,6 +1,26 @@
 {
- "actualizado": "2026-12-04T04:06:27Z",
+ "actualizado": "2026-12-04T13:52:12Z",
  "alertas": [
+  {
+   "id": "0001628280-26-077324",
+   "ticker": "TSLA",
+   "empresa": "Tesla",
+   "form": "8-K",
+   "fecha": "2026-12-04T02:36:52Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/0001628280-26-077324-index.htm",
+   "doc": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm",
+   "ia": false,
+   "items": [
+    "5.07"
+   ],
+   "tipo": "otros",
+   "sev": "neu",
+   "relevancia": 1,
+   "titulo": "Resultados de la votación de accionistas de Tesla",
+   "pri": "Se publicaron los resultados de lo que votaron los accionistas.",
+   "int": "Ítem 5.07: presentación de asuntos a votación de los tenedores.",
+   "porque": "Informativo; importa si una propuesta relevante fue rechazada."
+  },
   {
    "id": "0001824159-26-000023",
    "ticker": "PLTR",
@@ -5814,27 +5834,6 @@
    "pri": "John Ternus (CEO) vendió acciones de la empresa. Es común (impuestos, planes programados), así que por sí sola no es mala señal.",
    "int": "Venta en mercado abierto (código S): 25.412 acciones a ~$332,94. Revisa si es un plan 10b5-1.",
    "porque": "Las ventas de directivos son frecuentes; importan más si varios venden a la vez o si no hay plan programado."
-  },
-  {
-   "id": "0001551152-26-000030",
-   "ticker": "ABBV",
-   "empresa": "AbbVie",
-   "form": "8-K",
-   "fecha": "2026-10-05T20:07:45Z",
-   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000030/0001551152-26-000030-index.htm",
-   "doc": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000030/abbv-20261005.htm",
-   "ia": false,
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "tipo": "res",
-   "sev": "mix",
-   "relevancia": 3,
-   "titulo": "AbbVie publicó sus resultados del trimestre",
-   "pri": "La empresa dio a conocer cuánto vendió y ganó en el trimestre. Lo que más mueve la acción suele ser lo que espera para el futuro.",
-   "int": "Ítem 2.02: resultados de operaciones. Revisa el comunicado (anexo 99.1): ingresos, BPA, márgenes y guía.",
-   "porque": "Los resultados y, sobre todo, la guía para el próximo trimestre suelen mover más la acción que cualquier otra noticia."
   }
  ],
  "vistos": [
@@ -6791,6 +6790,7 @@
   "0001628280-26-077094",
   "0001628280-26-077096",
   "0001628280-26-077099",
+  "0001628280-26-077324",
   "0001628797-26-000004",
   "0001630253-26-000005",
   "0001630253-26-000007",
