@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-04T21:42:36Z",
+ "actualizado": "2026-12-05T03:07:01Z",
  "alertas": [
+  {
+   "id": "0001104659-26-134848",
+   "ticker": "AMZN",
+   "empresa": "Amazon Com",
+   "form": "8-K",
+   "fecha": "2026-12-04T22:05:07Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/0001104659-26-134848-index.htm",
+   "doc": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+   "ia": false,
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "tipo": "otros",
+   "sev": "neu",
+   "relevancia": 1,
+   "titulo": "Amazon Com comunicó un anuncio a sus inversionistas",
+   "pri": "La empresa comunicó algo que considera importante (puede ser un dividendo, una recompra u otro anuncio).",
+   "int": "Ítem 8.01: otros eventos. Suele incluir dividendos, recompras o actualizaciones relevantes.",
+   "porque": "Depende del contenido; revisa el documento."
+  },
   {
    "id": "0001403161-26-000169",
    "ticker": "V",
@@ -5818,24 +5839,6 @@
    "pri": "La empresa comunicó algo que considera importante (puede ser un dividendo, una recompra u otro anuncio).",
    "int": "Ítem 8.01: otros eventos. Suele incluir dividendos, recompras o actualizaciones relevantes.",
    "porque": "Depende del contenido; revisa el documento."
-  },
-  {
-   "id": "0001193125-26-414744",
-   "ticker": "BRK-B",
-   "empresa": "Berkshire Hathaway",
-   "form": "4",
-   "fecha": "2026-10-06T01:02:56Z",
-   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526414744/0001193125-26-414744-index.htm",
-   "doc": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526414744/xslF345X06/ownership.xml",
-   "ia": false,
-   "items": [],
-   "tipo": "otros",
-   "sev": "neu",
-   "relevancia": 3,
-   "titulo": "Berkshire Hathaway compró $192,6 millones en acciones de Lennar (LEN)",
-   "pri": "Berkshire Hathaway invirtió más dinero en otra empresa, Lennar, y aumentó su participación en ella.",
-   "int": "Compra en mercado abierto (código P): 2.418.637 acciones de Lennar (LEN) a ~$79,65. Berkshire Hathaway reporta como accionista de más del 10 %.",
-   "porque": "Muestra en qué está poniendo su dinero Berkshire Hathaway; para los accionistas de Lennar suele leerse como un voto de confianza."
   }
  ],
  "vistos": [
@@ -6380,6 +6383,7 @@
   "0001104659-26-132718",
   "0001104659-26-132719",
   "0001104659-26-133806",
+  "0001104659-26-134848",
   "0001108524-26-000212",
   "0001108524-26-000214",
   "0001108524-26-000217",
@@ -6564,6 +6568,7 @@
   "0001193125-26-488403",
   "0001193125-26-488404",
   "0001193125-26-488406",
+  "0001193125-26-488627",
   "0001196985-26-000004",
   "0001197647-26-000011",
   "0001197647-26-000013",
