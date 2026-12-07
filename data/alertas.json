@@ -1,6 +1,26 @@
 {
- "actualizado": "2026-12-07T04:43:52Z",
+ "actualizado": "2026-12-07T16:21:10Z",
  "alertas": [
+  {
+   "id": "0001628280-26-077532",
+   "ticker": "TSLA",
+   "empresa": "Tesla",
+   "form": "8-K",
+   "fecha": "2026-12-07T11:45:20Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/0001628280-26-077532-index.htm",
+   "doc": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+   "ia": false,
+   "items": [
+    "8.01"
+   ],
+   "tipo": "otros",
+   "sev": "neu",
+   "relevancia": 1,
+   "titulo": "Tesla comunicó un anuncio a sus inversionistas",
+   "pri": "La empresa comunicó algo que considera importante (puede ser un dividendo, una recompra u otro anuncio).",
+   "int": "Ítem 8.01: otros eventos. Suele incluir dividendos, recompras o actualizaciones relevantes.",
+   "porque": "Depende del contenido; revisa el documento."
+  },
   {
    "id": "0001104659-26-134848",
    "ticker": "AMZN",
@@ -5817,28 +5837,6 @@
    "pri": "La empresa entregó su reporte anual completo.",
    "int": "Formulario 10-K: estados financieros auditados, factores de riesgo y MD&A.",
    "porque": "Es el documento más completo sobre la empresa; útil para revisar riesgos nuevos."
-  },
-  {
-   "id": "0000093410-26-000192",
-   "ticker": "CVX",
-   "empresa": "Chevron",
-   "form": "8-K",
-   "fecha": "2026-10-06T21:16:59Z",
-   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000192/0000093410-26-000192-index.htm",
-   "doc": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000192/cvx-20261006.htm",
-   "ia": false,
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "tipo": "otros",
-   "sev": "neu",
-   "relevancia": 1,
-   "titulo": "Chevron comunicó un anuncio a sus inversionistas",
-   "pri": "La empresa comunicó algo que considera importante (puede ser un dividendo, una recompra u otro anuncio).",
-   "int": "Ítem 8.01: otros eventos. Suele incluir dividendos, recompras o actualizaciones relevantes.",
-   "porque": "Depende del contenido; revisa el documento."
   }
  ],
  "vistos": [
@@ -6807,6 +6805,7 @@
   "0001628280-26-077096",
   "0001628280-26-077099",
   "0001628280-26-077324",
+  "0001628280-26-077532",
   "0001628797-26-000004",
   "0001630253-26-000005",
   "0001630253-26-000007",
