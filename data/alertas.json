@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-08T05:14:20Z",
+ "actualizado": "2026-12-08T16:42:59Z",
  "alertas": [
+  {
+   "id": "0000200406-26-000207",
+   "ticker": "JNJ",
+   "empresa": "Johnson & Johnson",
+   "form": "8-K",
+   "fecha": "2026-12-08T12:04:46Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/0000200406-26-000207-index.htm",
+   "doc": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/jnj-20261208.htm",
+   "ia": false,
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "tipo": "otros",
+   "sev": "neu",
+   "relevancia": 1,
+   "titulo": "Johnson & Johnson compartió una presentación para inversionistas",
+   "pri": "La empresa compartió una presentación o comunicado para inversionistas.",
+   "int": "Ítem 7.01: divulgación bajo Regulación FD (presentaciones, comunicados).",
+   "porque": "A veces incluye actualizaciones de guía; vale la pena revisarlo."
+  },
   {
    "id": "0000019617-26-000424",
    "ticker": "JPM",
@@ -5818,26 +5839,6 @@
    "pri": "La empresa dio a conocer cuánto vendió y ganó en el trimestre. Lo que más mueve la acción suele ser lo que espera para el futuro.",
    "int": "Ítem 2.02: resultados de operaciones. Revisa el comunicado (anexo 99.1): ingresos, BPA, márgenes y guía.",
    "porque": "Los resultados y, sobre todo, la guía para el próximo trimestre suelen mover más la acción que cualquier otra noticia."
-  },
-  {
-   "id": "0000004962-26-000376",
-   "ticker": "AXP",
-   "empresa": "American Express",
-   "form": "8-K",
-   "fecha": "2026-10-08T20:38:48Z",
-   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000376/0000004962-26-000376-index.htm",
-   "doc": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000376/axp-20261008.htm",
-   "ia": false,
-   "items": [
-    "7.01"
-   ],
-   "tipo": "otros",
-   "sev": "neu",
-   "relevancia": 1,
-   "titulo": "American Express compartió una presentación para inversionistas",
-   "pri": "La empresa compartió una presentación o comunicado para inversionistas.",
-   "int": "Ítem 7.01: divulgación bajo Regulación FD (presentaciones, comunicados).",
-   "porque": "A veces incluye actualizaciones de guía; vale la pena revisarlo."
   }
  ],
  "vistos": [
@@ -5996,6 +5997,7 @@
   "0000070858-26-000609",
   "0000070858-26-000611",
   "0000070858-26-000612",
+  "0000070858-26-000624",
   "0000072971-26-000308",
   "0000072971-26-000312",
   "0000072971-26-000313",
@@ -6079,6 +6081,7 @@
   "0000200406-26-000197",
   "0000200406-26-000199",
   "0000200406-26-000201",
+  "0000200406-26-000207",
   "0000310158-26-000230",
   "0000310158-26-000232",
   "0000310158-26-000234",
