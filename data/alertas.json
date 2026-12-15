@@ -1,6 +1,70 @@
 {
- "actualizado": "2026-12-14T11:05:53Z",
+ "actualizado": "2026-12-15T08:30:53Z",
  "alertas": [
+  {
+   "id": "0001552781-26-000573",
+   "ticker": "KO",
+   "empresa": "Coca-Cola",
+   "form": "8-K",
+   "fecha": "2026-12-14T21:38:59Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/0001552781-26-000573-index.htm",
+   "doc": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/e26465_ko-8k.htm",
+   "ia": false,
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "tipo": "dir",
+   "sev": "mix",
+   "relevancia": 2,
+   "titulo": "Cambio en la dirección de Coca-Cola",
+   "pri": "Entró o salió alguien importante de la dirección o de la junta de la empresa.",
+   "int": "Ítem 5.02: salida/nombramiento de directivos o consejeros, o cambios en su compensación.",
+   "porque": "Una salida repentina (sobre todo del CEO o del director financiero) suele preocupar al mercado."
+  },
+  {
+   "id": "0001193125-26-495937",
+   "ticker": "ORCL",
+   "empresa": "Oracle",
+   "form": "8-K",
+   "fecha": "2026-12-14T21:15:02Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/0001193125-26-495937-index.htm",
+   "doc": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
+   "ia": false,
+   "items": [
+    "2.02",
+    "8.01",
+    "9.01"
+   ],
+   "tipo": "res",
+   "sev": "mix",
+   "relevancia": 3,
+   "titulo": "Oracle publicó sus resultados del trimestre",
+   "pri": "La empresa dio a conocer cuánto vendió y ganó en el trimestre. Lo que más mueve la acción suele ser lo que espera para el futuro.",
+   "int": "Ítem 2.02: resultados de operaciones. Revisa el comunicado (anexo 99.1): ingresos, BPA, márgenes y guía.",
+   "porque": "Los resultados y, sobre todo, la guía para el próximo trimestre suelen mover más la acción que cualquier otra noticia."
+  },
+  {
+   "id": "0000200406-26-000221",
+   "ticker": "JNJ",
+   "empresa": "Johnson & Johnson",
+   "form": "8-K",
+   "fecha": "2026-12-14T14:16:17Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/0000200406-26-000221-index.htm",
+   "doc": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/jnj-20261214.htm",
+   "ia": false,
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "tipo": "dir",
+   "sev": "mix",
+   "relevancia": 2,
+   "titulo": "Cambio en la dirección de Johnson & Johnson",
+   "pri": "Entró o salió alguien importante de la dirección o de la junta de la empresa.",
+   "int": "Ítem 5.02: salida/nombramiento de directivos o consejeros, o cambios en su compensación.",
+   "porque": "Una salida repentina (sobre todo del CEO o del director financiero) suele preocupar al mercado."
+  },
   {
    "id": "0001104659-26-136290",
    "ticker": "C",
@@ -5759,69 +5823,6 @@
    "pri": "Entró o salió alguien importante de la dirección o de la junta de la empresa.",
    "int": "Ítem 5.02: salida/nombramiento de directivos o consejeros, o cambios en su compensación.",
    "porque": "Una salida repentina (sobre todo del CEO o del director financiero) suele preocupar al mercado."
-  },
-  {
-   "id": "0001104659-26-116198",
-   "ticker": "CAT",
-   "empresa": "Caterpillar",
-   "form": "8-K",
-   "fecha": "2026-10-15T19:31:00Z",
-   "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926116198/0001104659-26-116198-index.htm",
-   "doc": "https://www.sec.gov/Archives/edgar/data/18230/000110465926116198/tm2627668d1_8k.htm",
-   "ia": false,
-   "items": [
-    "5.02",
-    "8.01",
-    "9.01"
-   ],
-   "tipo": "dir",
-   "sev": "mix",
-   "relevancia": 2,
-   "titulo": "Cambio en la dirección de Caterpillar",
-   "pri": "Entró o salió alguien importante de la dirección o de la junta de la empresa.",
-   "int": "Ítem 5.02: salida/nombramiento de directivos o consejeros, o cambios en su compensación.",
-   "porque": "Una salida repentina (sobre todo del CEO o del director financiero) suele preocupar al mercado."
-  },
-  {
-   "id": "0000004962-26-000383",
-   "ticker": "AXP",
-   "empresa": "American Express",
-   "form": "8-K",
-   "fecha": "2026-10-15T16:00:20Z",
-   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000383/0000004962-26-000383-index.htm",
-   "doc": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000383/axp-20261015.htm",
-   "ia": false,
-   "items": [
-    "7.01"
-   ],
-   "tipo": "otros",
-   "sev": "neu",
-   "relevancia": 1,
-   "titulo": "American Express compartió una presentación para inversionistas",
-   "pri": "La empresa compartió una presentación o comunicado para inversionistas.",
-   "int": "Ítem 7.01: divulgación bajo Regulación FD (presentaciones, comunicados).",
-   "porque": "A veces incluye actualizaciones de guía; vale la pena revisarlo."
-  },
-  {
-   "id": "0000909832-26-000096",
-   "ticker": "COST",
-   "empresa": "Costco Wholesale",
-   "form": "8-K",
-   "fecha": "2026-10-14T20:16:05Z",
-   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000096/0000909832-26-000096-index.htm",
-   "doc": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000096/cost-20261014.htm",
-   "ia": false,
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "tipo": "otros",
-   "sev": "neu",
-   "relevancia": 1,
-   "titulo": "Costco Wholesale comunicó un anuncio a sus inversionistas",
-   "pri": "La empresa comunicó algo que considera importante (puede ser un dividendo, una recompra u otro anuncio).",
-   "int": "Ítem 8.01: otros eventos. Suele incluir dividendos, recompras o actualizaciones relevantes.",
-   "porque": "Depende del contenido; revisa el documento."
   }
  ],
  "vistos": [
@@ -6077,6 +6078,7 @@
   "0000200406-26-000207",
   "0000200406-26-000209",
   "0000200406-26-000211",
+  "0000200406-26-000221",
   "0000310158-26-000230",
   "0000310158-26-000232",
   "0000310158-26-000234",
@@ -6258,6 +6260,9 @@
   "0000858877-26-000200",
   "0000858877-26-000201",
   "0000858877-26-000203",
+  "0000858877-26-000207",
+  "0000858877-26-000208",
+  "0000858877-26-000209",
   "0000886982-26-000529",
   "0000886982-26-000532",
   "0000895421-26-000288",
@@ -6621,6 +6626,7 @@
   "0001193125-26-491269",
   "0001193125-26-492053",
   "0001193125-26-493280",
+  "0001193125-26-495937",
   "0001195358-26-000002",
   "0001196985-26-000004",
   "0001197647-26-000011",
@@ -6749,6 +6755,7 @@
   "0001403161-26-000169",
   "0001403161-26-000170",
   "0001403161-26-000171",
+  "0001403161-26-000172",
   "0001453149-26-000008",
   "0001467858-26-000056",
   "0001467858-26-000059",
@@ -6770,6 +6777,7 @@
   "0001551152-26-000037",
   "0001551715-26-000002",
   "0001552781-26-000567",
+  "0001552781-26-000573",
   "0001554339-26-000004",
   "0001554533-26-000014",
   "0001557979-26-000010",
@@ -7028,6 +7036,7 @@
   "0002006416-26-000019",
   "0002006416-26-000021",
   "0002015287-26-000024",
+  "0002015287-26-000027",
   "0002015707-26-000005",
   "0002015720-26-000005",
   "0002015929-26-000009",
