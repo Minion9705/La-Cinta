@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-19T01:45:37Z",
+ "actualizado": "2026-12-19T03:51:50Z",
  "alertas": [
+  {
+   "id": "0001193125-26-503585",
+   "ticker": "BRK-B",
+   "empresa": "Berkshire Hathaway",
+   "form": "4",
+   "fecha": "2026-12-19T01:54:04Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/0001193125-26-503585-index.htm",
+   "doc": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/xslF345X06/ownership.xml",
+   "ia": false,
+   "items": [],
+   "tipo": "otros",
+   "sev": "neu",
+   "relevancia": 3,
+   "titulo": "Berkshire Hathaway compró $308,4 millones en acciones de Delta Air Lines (DAL)",
+   "pri": "Berkshire Hathaway invirtió más dinero en otra empresa, Delta Air Lines, y aumentó su participación en ella.",
+   "int": "Compra en mercado abierto (código P): 3.815.762 acciones de Delta Air Lines (DAL) a ~$80,83. Berkshire Hathaway reporta como accionista de más del 10 %.",
+   "porque": "Muestra en qué está poniendo su dinero Berkshire Hathaway; para los accionistas de Delta Air Lines suele leerse como un voto de confianza."
+  },
   {
    "id": "0000796343-26-000185",
    "ticker": "ADBE",
@@ -5804,27 +5822,6 @@
    "pri": "La empresa dio a conocer cuánto vendió y ganó en el trimestre. Lo que más mueve la acción suele ser lo que espera para el futuro.",
    "int": "Ítem 2.02: resultados de operaciones. Revisa el comunicado (anexo 99.1): ingresos, BPA, márgenes y guía.",
    "porque": "Los resultados y, sobre todo, la guía para el próximo trimestre suelen mover más la acción que cualquier otra noticia."
-  },
-  {
-   "id": "0001193125-26-425881",
-   "ticker": "CRM",
-   "empresa": "Salesforce",
-   "form": "8-K",
-   "fecha": "2026-10-20T13:16:53Z",
-   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000119312526425881/0001193125-26-425881-index.htm",
-   "doc": "https://www.sec.gov/Archives/edgar/data/1108524/000119312526425881/d516983d8k.htm",
-   "ia": false,
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "tipo": "otros",
-   "sev": "neu",
-   "relevancia": 1,
-   "titulo": "Salesforce compartió una presentación para inversionistas",
-   "pri": "La empresa compartió una presentación o comunicado para inversionistas.",
-   "int": "Ítem 7.01: divulgación bajo Regulación FD (presentaciones, comunicados).",
-   "porque": "A veces incluye actualizaciones de guía; vale la pena revisarlo."
   }
  ],
  "vistos": [
@@ -6490,6 +6487,7 @@
   "0001104659-26-137882",
   "0001104659-26-137886",
   "0001104659-26-137966",
+  "0001104659-26-139278",
   "0001108524-26-000212",
   "0001108524-26-000214",
   "0001108524-26-000217",
@@ -6703,6 +6701,7 @@
   "0001193125-26-500203",
   "0001193125-26-501733",
   "0001193125-26-501737",
+  "0001193125-26-503585",
   "0001195358-26-000002",
   "0001196985-26-000004",
   "0001197647-26-000011",
