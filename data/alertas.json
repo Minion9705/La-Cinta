@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-30T15:58:15Z",
+ "actualizado": "2026-12-30T21:45:51Z",
  "alertas": [
+  {
+   "id": "0000320187-26-000235",
+   "ticker": "NKE",
+   "empresa": "Nike",
+   "form": "10-Q",
+   "fecha": "2026-12-30T21:30:46Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000235/0000320187-26-000235-index.htm",
+   "doc": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000235/nke-20261130.htm",
+   "ia": false,
+   "items": [],
+   "tipo": "rep",
+   "sev": "neu",
+   "relevancia": 1,
+   "titulo": "Nike presentó su reporte trimestral (10-Q)",
+   "pri": "La empresa entregó su reporte oficial del trimestre, con todos los detalles.",
+   "int": "Formulario 10-Q: estados financieros trimestrales no auditados y análisis de la gerencia (MD&A).",
+   "porque": "Normalmente ya se conocían los números, pero puede traer detalles nuevos sobre riesgos."
+  },
   {
    "id": "0001730168-26-000102",
    "ticker": "AVGO",
@@ -5795,27 +5813,6 @@
    "pri": "La empresa entregó su reporte oficial del trimestre, con todos los detalles.",
    "int": "Formulario 10-Q: estados financieros trimestrales no auditados y análisis de la gerencia (MD&A).",
    "porque": "Normalmente ya se conocían los números, pero puede traer detalles nuevos sobre riesgos."
-  },
-  {
-   "id": "0000097745-26-000173",
-   "ticker": "TMO",
-   "empresa": "Thermo Fisher",
-   "form": "8-K",
-   "fecha": "2026-10-21T10:03:16Z",
-   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/0000097745-26-000173-index.htm",
-   "doc": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/tmo-20261021.htm",
-   "ia": false,
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "tipo": "res",
-   "sev": "mix",
-   "relevancia": 3,
-   "titulo": "Thermo Fisher publicó sus resultados del trimestre",
-   "pri": "La empresa dio a conocer cuánto vendió y ganó en el trimestre. Lo que más mueve la acción suele ser lo que espera para el futuro.",
-   "int": "Ítem 2.02: resultados de operaciones. Revisa el comunicado (anexo 99.1): ingresos, BPA, márgenes y guía.",
-   "porque": "Los resultados y, sobre todo, la guía para el próximo trimestre suelen mover más la acción que cualquier otra noticia."
   }
  ],
  "vistos": [
@@ -6126,6 +6123,7 @@
   "0000320187-26-000211",
   "0000320187-26-000222",
   "0000320187-26-000228",
+  "0000320187-26-000235",
   "0000320193-26-000024",
   "0000320193-26-000026",
   "0000354950-26-000172",
