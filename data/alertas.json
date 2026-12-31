@@ -1,6 +1,26 @@
 {
- "actualizado": "2026-12-31T16:50:00Z",
+ "actualizado": "2026-12-31T22:18:34Z",
  "alertas": [
+  {
+   "id": "0000050863-26-000199",
+   "ticker": "INTC",
+   "empresa": "Intel",
+   "form": "8-K",
+   "fecha": "2026-12-31T21:07:53Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000199/0000050863-26-000199-index.htm",
+   "doc": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000199/intc-20261224.htm",
+   "ia": false,
+   "items": [
+    "5.02"
+   ],
+   "tipo": "dir",
+   "sev": "mix",
+   "relevancia": 2,
+   "titulo": "Cambio en la dirección de Intel",
+   "pri": "Entró o salió alguien importante de la dirección o de la junta de la empresa.",
+   "int": "Ítem 5.02: salida/nombramiento de directivos o consejeros, o cambios en su compensación.",
+   "porque": "Una salida repentina (sobre todo del CEO o del director financiero) suele preocupar al mercado."
+  },
   {
    "id": "0000320187-26-000235",
    "ticker": "NKE",
@@ -5795,24 +5815,6 @@
    "pri": "La empresa dio a conocer cuánto vendió y ganó en el trimestre. Lo que más mueve la acción suele ser lo que espera para el futuro.",
    "int": "Ítem 2.02: resultados de operaciones. Revisa el comunicado (anexo 99.1): ingresos, BPA, márgenes y guía.",
    "porque": "Los resultados y, sobre todo, la guía para el próximo trimestre suelen mover más la acción que cualquier otra noticia."
-  },
-  {
-   "id": "0001065280-26-000291",
-   "ticker": "NFLX",
-   "empresa": "Netflix",
-   "form": "10-Q",
-   "fecha": "2026-10-21T20:01:46Z",
-   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/0001065280-26-000291-index.htm",
-   "doc": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm",
-   "ia": false,
-   "items": [],
-   "tipo": "rep",
-   "sev": "neu",
-   "relevancia": 1,
-   "titulo": "Netflix presentó su reporte trimestral (10-Q)",
-   "pri": "La empresa entregó su reporte oficial del trimestre, con todos los detalles.",
-   "int": "Formulario 10-Q: estados financieros trimestrales no auditados y análisis de la gerencia (MD&A).",
-   "porque": "Normalmente ya se conocían los números, pero puede traer detalles nuevos sobre riesgos."
   }
  ],
  "vistos": [
@@ -5912,6 +5914,7 @@
   "0000050863-26-000191",
   "0000050863-26-000194",
   "0000050863-26-000195",
+  "0000050863-26-000199",
   "0000051143-26-000086",
   "0000051143-26-000093",
   "0000051143-26-000095",
@@ -5988,6 +5991,7 @@
   "0000070858-26-000612",
   "0000070858-26-000624",
   "0000070858-26-000627",
+  "0000070858-26-000629",
   "0000072971-26-000308",
   "0000072971-26-000312",
   "0000072971-26-000313",
